@@ -1,4 +1,3 @@
-```markdown
 # ETL Sales Data Project
 
 ## 📌 Overview
@@ -36,7 +35,7 @@ This project demonstrates a complete ETL (Extract, Transform, Load) pipeline for
 - Load cleaned data using `pandas.to_sql()` with chunking for performance
 
 ## 📁 Project Structure
-```
+
 etl_sales/
 ├── data/
 │   └── sales.csv              # Raw data (not uploaded to GitHub)
@@ -48,7 +47,6 @@ etl_sales/
 │   └── dashboard.png          # Power BI dashboard screenshot
 ├── .gitignore                 # Files and folders to exclude
 └── README.md                  # Project documentation
-```
 
 ## 🚀 How to Run
 
